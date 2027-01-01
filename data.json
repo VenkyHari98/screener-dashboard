@@ -1,12 +1,12 @@
 {
-  "timestamp": "01 Jan 2027 04:02 PM IST",
+  "timestamp": "01 Jan 2027 11:38 PM IST",
   "date": "2027-01-01",
   "session": "Post-Market",
   "market": {
     "nifty": 25275.5,
     "niftyChg": 0.07,
-    "sensex": 82154.55,
-    "sensexChg": 0.05
+    "sensex": 82228.83,
+    "sensexChg": 0.14
   },
   "scan_summary": [
     {
